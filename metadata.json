@@ -1,0 +1,6 @@
+{
+  "name": "Occupational Nutritionist",
+  "description": "A personalized daily meal planner and occupational nutrition coach designed to keep you healthy, prevent illness, and fuel you specifically for the physical and mental demands of your job.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
